@@ -14,6 +14,10 @@ use std::sync::Arc;
 
 use dotenvy::dotenv;
 use mofa_sdk::kernel::agent::prelude::*;
+// prelude contains, from kernel, {
+//         AgentCapabilities, AgentCapabilitiesBuilder, AgentContext, AgentError, AgentInput,
+//         AgentMetadata, AgentOutput, AgentResult, AgentState, MoFAAgent,
+//     };
 use mofa_sdk::llm::{LLMClient, openai_from_env};
 
 // ── 1. Define the Agent ──────────────────────────────────────────────────────
